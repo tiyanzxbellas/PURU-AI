@@ -13,10 +13,10 @@
 ```
 {
   "arch": "amd64",
-  "go_ver": "go1.26.9",
-  "memory_mb": 0,
+  "go_ver": "go1.26.11",
+  "memory_mb": 1,
   "os": "linux",
   "restricted": true,
-  "workspace": "/tmp/puru-tools-dump-2337763168"
+  "workspace": "/tmp/puru-tools-dump-3903951033"
 }
 ```
